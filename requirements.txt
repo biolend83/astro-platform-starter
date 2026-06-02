@@ -1,0 +1,20 @@
+# Combined minimal requirements for DeepSeek & Qwen inference and conversion
+
+torch>=2.1.0
+transformers>=4.35.0
+safetensors
+tqdm
+triton
+numpy
+sentencepiece
+tokenizers
+accelerate
+huggingface_hub
+fastapi
+uvicorn
+sse_starlette
+# Optional tools (quantization / serving)
+auto-gptq
+vllm
+
+# Note: Some packages require specific CUDA/PyTorch versions (see each model's README).

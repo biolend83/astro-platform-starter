@@ -1,0 +1,24 @@
+{
+  "models": [
+    {
+      "id": "Qwen/Qwen-7B-Chat-Int4",
+      "preferred_precision": "int4",
+      "estimated_size_gb": 4
+    },
+    {
+      "id": "Qwen/Qwen-14B-Chat-Int4",
+      "preferred_precision": "int4",
+      "estimated_size_gb": 12
+    },
+    {
+      "id": "Qwen/Qwen-72B-Chat-Int8",
+      "preferred_precision": "int8",
+      "estimated_size_gb": 80
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B",
+      "preferred_precision": "bf16",
+      "estimated_size_gb": 15
+    }
+  ]
+}
